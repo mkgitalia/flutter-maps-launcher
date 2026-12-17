@@ -3,8 +3,8 @@ version '1.0-SNAPSHOT'
 
 // Niente buildscript: AGP e Kotlin Gradle Plugin li fornisce l'app che usa il plugin.
 apply plugin: 'com.android.library'
-// Necessario finche' l'app usa il Kotlin Gradle Plugin legacy (android.builtInKotlin=false)
-apply plugin: 'kotlin-android'
+// Kotlin e' integrato in AGP 9 (built-in Kotlin): non serve piu' applicare kotlin-android.
+// Richiede che l'app usi android.builtInKotlin=true.
 
 android {
     namespace "com.example.maps_launcher"
